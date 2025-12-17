@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/secondaryLightGrey"
+    android:padding="16dp"
+    android:fillViewport="true"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Back Arrow -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back" />
+
+        <!-- Greeting + Quote -->
+        <TextView
+            android:id="@+id/tvGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hi, John 👋"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvQuote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Where to next? Let’s plan your journey ✨"
+            android:textSize="14sp"
+            android:textColor="@color/grey"
+            android:layout_marginBottom="16dp" />
+
+        <!-- White Card with Calendar + Inputs -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="844dp"
+            android:background="@drawable/bg_card_white_grey"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Date Selection -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="8dp"
+                android:text="Select Dates"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- ⚠️ Calendar -->
+            <com.prolificinteractive.materialcalendarview.MaterialCalendarView
+                android:id="@+id/calendarView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:mcv_firstDayOfWeek="monday"
+                app:mcv_selectionColor="@color/secondaryTealdark"
+                app:mcv_showOtherDates="all"
+                app:mcv_tileHeight="48dp"
+                app:mcv_tileWidth="48dp" />
+
+            <!-- Tour About -->
+            <EditText
+                android:id="@+id/etTourAbout"
+                android:layout_width="347dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card_white_grey"
+                android:hint="What is your tour about?"
+                android:inputType="textMultiLine"
+                android:maxLines="4"
+                android:minLines="2"
+                android:padding="12dp" />
+
+            <!-- Locations -->
+            <EditText
+                android:id="@+id/etLocations"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_white_grey"
+                android:hint="Locations"
+                android:inputType="textMultiLine"
+                android:maxLines="4"
+                android:minLines="2"
+                android:padding="12dp" />
+
+            <!-- Remarks -->
+
+            <!-- Save Button -->
+            <EditText
+                android:id="@+id/etRemarks"
+                android:layout_width="347dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_white_grey"
+                android:hint="Remarks"
+                android:inputType="textMultiLine"
+                android:maxLines="4"
+                android:minLines="2"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnSaveTrip"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_button_selector"
+                android:text="Save Trip"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

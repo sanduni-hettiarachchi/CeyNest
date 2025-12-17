@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App Theme -->
+    <style name="Theme.CEYNEST" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primaryTurquoise</item>
+        <item name="colorPrimaryVariant">@color/secondaryTeal</item>
+        <item name="colorOnPrimary">@color/primaryWhite</item>
+
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/accentNavy</item>
+        <item name="colorOnSecondary">@color/primaryWhite</item>
+
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/primaryTurquoise</item>
+        <item name="android:navigationBarColor">@color/primaryWhite</item>
+
+        <!-- ✅ Prevent purple tint on buttons -->
+        <item name="android:buttonStyle">@style/AppButton</item>
+        <item name="materialButtonStyle">@style/AppButton</item>
+    </style>
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.CEYNEST" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- ✅ Custom Button Style -->
+    <style name="AppButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:backgroundTint">@null</item>
+        <item name="android:textColor">@color/primaryWhite</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Extend content into system bars -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+
+</resources>

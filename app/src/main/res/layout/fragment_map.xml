@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@android:color/white"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 🗺️ Google Map -->
+        <fragment
+            android:id="@+id/mapFragment"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 📍 Current Location Title -->
+        <TextView
+            android:id="@+id/locationName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Getting your location..."
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:drawableLeft="@drawable/ic_location"
+            android:drawablePadding="10dp"
+            android:paddingBottom="16dp" />
+        
+        <!-- 🎯 Nearby Travel Places Title -->
+        <TextView
+            android:id="@+id/nearbyPlacesTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nearby Travel Places"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            android:visibility="gone" />
+        
+        <!-- 📋 Nearby Places List -->
+        <LinearLayout
+            android:id="@+id/nearbyPlacesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone" />
+
+        <!-- 🖼️ Images Row -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="142dp"
+            android:paddingBottom="20dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="121dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="12dp"
+                    android:background="@drawable/rounded_corners"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/sample11" />
+
+                <ImageView
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_marginEnd="12dp"
+                    android:background="@drawable/rounded_corners"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/sample22" />
+
+                <ImageView
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_marginEnd="12dp"
+                    android:background="@drawable/rounded_corners"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/sample33" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- 📝 Long Description -->
+        <TextView
+            android:id="@+id/locationDescription"
+            android:layout_width="361dp"
+            android:layout_height="173dp"
+            android:lineSpacingExtra="6dp"
+            android:paddingBottom="24dp"
+            android:text="ChatGPT said:
+
+Visit Kandy to see the Temple of the Tooth, stroll around Kandy Lake, and explore Royal Botanical Gardens. Enjoy a short walk in Udawatta Kele Sanctuary, shop at local markets, and watch a Kandyan dance performance. Relax in cafés and soak in the city’s scenic charm."
+            android:textSize="16sp" />
+
+        <!-- 🔘 Bottom Buttons -->
+        <LinearLayout
+            android:layout_width="343dp"
+            android:layout_height="162dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingBottom="24dp"
+            android:weightSum="4">
+
+            <ImageView
+                android:layout_width="72dp"
+                android:layout_height="89dp"
+                android:src="@drawable/ic_directions" />
+
+            <ImageView
+                android:layout_width="104dp"
+                android:layout_height="120dp"
+                android:src="@drawable/ic_save" />
+
+            <ImageView
+                android:layout_width="85dp"
+                android:layout_height="117dp"
+                android:src="@drawable/ic_nearby" />
+
+            <ImageView
+                android:layout_width="93dp"
+                android:layout_height="162dp"
+                android:src="@drawable/ic_share" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

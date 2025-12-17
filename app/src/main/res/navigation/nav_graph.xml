@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FirstFragment">
+
+    <fragment
+        android:id="@+id/emergencyToolkitFragment"
+        android:name="com.example.ceynest.EmergencyToolkitFragment"
+        android:label="Emergency Toolkit"
+        tools:layout="@layout/fragment_emergency_toolkit" />
+
+    <fragment
+        android:id="@+id/emergencyChecklistFragment"
+        android:name="com.example.ceynest.EmergencyChecklistFragment"
+        android:label="Emergency Checklist"
+        tools:layout="@layout/fragment_emergency_checklist">
+        <action
+            android:id="@+id/action_emergencyChecklistFragment_to_emergencyToolkitFragment"
+            app:destination="@id/emergencyToolkitFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/emergencyNumbersFragment"
+        android:name="com.example.ceynest.EmergencyNumbersFragment"
+        android:label="Emergency Numbers"
+        tools:layout="@layout/fragment_emergency_numbers">
+        <action
+            android:id="@+id/action_emergencyNumbersFragment_to_emergencyToolkitFragment"
+            app:destination="@id/emergencyToolkitFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/firstAidGuideFragment"
+        android:name="com.example.ceynest.FirstAidGuideFragment"
+        android:label="First Aid Guide"
+        tools:layout="@layout/fragment_firstaid_guide">
+        <action
+            android:id="@+id/action_firstAidGuideFragment_to_emergencyToolkitFragment"
+            app:destination="@id/emergencyToolkitFragment" />
+    </fragment>
+
+</navigation>

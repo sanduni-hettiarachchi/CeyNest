@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/secondaryLightGrey"
+    android:padding="16dp">
+
+
+
+    <!-- White Card -->
+    <LinearLayout
+        android:layout_width="342dp"
+        android:layout_height="405dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_card_white_grey"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.prolificinteractive.materialcalendarview.MaterialCalendarView
+            android:id="@+id/calendarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:mcv_dateTextAppearance="@style/CalendarDate"
+            app:mcv_selectionColor="@color/secondaryTeal"
+            app:mcv_showOtherDates="all"
+            app:mcv_weekDayTextAppearance="@style/CalendarWeekDay" />
+
+        <Button
+            android:id="@+id/btnSaveTrip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_button_selector"
+            android:text="Save Trip"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</LinearLayout>
